@@ -1,0 +1,19 @@
+14:04:08.844 [trozo 0] lanzado PID 4900 rango=[2,2500001)
+14:04:08.891 [trozo 1] lanzado PID 28344 rango=[2500001,5000000)
+14:04:08.897 [trozo 2] lanzado PID 15348 rango=[5000000,7499999)
+14:04:08.902 [trozo 3] lanzado PID 17844 rango=[7499999,9999998)
+14:04:08.909 [trozo 4] lanzado PID 4408 rango=[9999998,12499997)
+14:04:08.917 [trozo 5] lanzado PID 17440 rango=[12499997,14999996)
+14:04:08.924 [trozo 6] lanzado PID 33516 rango=[14999996,17499995)
+14:04:08.930 [trozo 7] lanzado PID 26888 rango=[17499995,20000000)
+14:04:11.181 [trozo 0] terminado con código 0
+14:04:11.629 [trozo 1] terminado con código 0
+14:04:11.848 [trozo 2] terminado con código 0
+14:04:12.018 [trozo 3] terminado con código 0
+14:04:12.036 [trozo 4] terminado con código 0
+14:04:12.039 [trozo 5] terminado con código 1
+Trozo 5 falló con código 1. Véase trazas\trozo-5.log
+14:04:12.363 [trozo 6] terminado con código 0
+14:04:12.441 [trozo 7] terminado con código 0
+ABORTADO: al menos un trozo falló
+Código del padre: 1

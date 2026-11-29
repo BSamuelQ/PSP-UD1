@@ -1,0 +1,18 @@
+PID: 30112
+Procesadores lógicos disponibles: 12
+Pulsa Intro para continuar...
+
+> Get-Process -Id 30112
+java.exe                     30112
+
+Procesos en Get-Process: 348
+Núcleos físicos: 6; procesadores lógicos: 12
+Procesos seleccionados: codex.exe (12360), powershell.exe (28528), services.exe (704), lsass.exe (892), conhost.exe (3564)
+
+CPU acumulada durante 2 s de espera: 0.00 ms
+Bytes leídos: 2147483648
+CPU acumulada durante la lectura: 656.25 ms
+Pulsa Intro para salir...
+Código de salida tras TerminateProcess: 1
+
+Captura directa adicional: PID 33988, Microsoft OpenJDK 21, 360 procesos visibles para Java.

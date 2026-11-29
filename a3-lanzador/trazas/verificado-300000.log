@@ -1,0 +1,4 @@
+[paso 1 (cálculo)] PID 6420 -> C:\Users\evils\Documents\Codex\psp-jdk21\jdk-21.0.13.1+2\bin\java.exe Calculo.java 2 300000
+[paso 2 (compresión)] PID 1916 -> C:\Users\evils\Documents\Codex\psp-jdk21\jdk-21.0.13.1+2\bin\jar.exe --create --no-manifest --file trazas\resultado-1795957455766.zip -C trazas resultado-1795957455766.txt
+Completado: trazas\resultado-1795957455766.zip
+Código padre: 0
